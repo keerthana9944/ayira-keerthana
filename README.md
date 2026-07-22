@@ -209,17 +209,17 @@ Planned improvements include:
 
 # System Architecture
 
-User Input
-    ↓
-Express API
-    ↓
-AI Risk Engine
-    ↓
-SQLite Database
-    ↓
-Report Generation
-    ↓
-React Dashboard
+- User Input
+-     ↓
+- Express API
+-     ↓
+- AI Risk Engine
+-     ↓
+- SQLite Database
+-     ↓
+- Report Generation
+-     ↓
+- React Dashboard
 
 ---
 
